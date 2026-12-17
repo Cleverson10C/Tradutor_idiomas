@@ -6,8 +6,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto é uma aplicação desktop desenvolvida em **Python** que permite traduzir textos entre diversos idiomas de forma simples e intuitiva.  
-A interface gráfica foi construída com **CustomTkinter**, enquanto a tradução é realizada através da biblioteca **deep-translator** (GoogleTranslator).
+O **Tradutor de Idiomas** é uma aplicação desktop para traduzir textos entre oito idiomas em uma única janela.
+
+### Como funciona na prática
+
+1. Digite ou cole o texto, selecione os idiomas de origem e destino e clique em **Traduzir**.
+2. O resultado aparece em um campo separado. A janela avisa quando a entrada está vazia ou quando a tradução falha.
+
+### Como o projeto é construído
+
+A interface usa CustomTkinter e a tradução é feita pelo `GoogleTranslator` da biblioteca `deep-translator`, que depende de conexão com a internet.
 
 ---
 
