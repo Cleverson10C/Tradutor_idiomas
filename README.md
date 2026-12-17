@@ -46,6 +46,15 @@ A interface usa CustomTkinter e a tradução é feita pelo `GoogleTranslator` da
 
 ---
 
+## 🗂️ Estrutura do projeto
+
+```text
+Tradutor_idiomas/
+├── app.py                            # Interface CustomTkinter, seleção de idiomas e lógica de tradução
+├── google-translation-sem-preto.ico  # Ícone da aplicação desktop
+└── README.md                         # Documentação do projeto
+```
+
 ## ⚙️ Instalação e uso
 
 Clone o repositório e execute estes comandos no terminal.
